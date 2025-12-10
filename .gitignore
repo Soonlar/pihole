@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear on external disks
+.Spotlight-V100
+.Trashes
+
+# Editors / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python virtualenvs (if you ever add tooling)
+venv/
+.env/
+
+# Logs
+*.log
+
+# Backup files
+*~
+*.bak
+*.tmp
+
