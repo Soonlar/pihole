@@ -1,6 +1,6 @@
 # Pi-hole on Proxmox + Xfinity (XB7/XB8) – Full Setup
 
-This repo documents and automates a **Pi-hole** deployment running on:
+This repo documents and automates a **Pihole** deployment running on:
 
 - **Hypervisor:** Proxmox
 - **Guest OS:** Linux Mint
@@ -53,5 +53,5 @@ Because modern Xfinity gateways are locked down (no DHCP reservations, no DNS ov
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/<your-username>/pihole-proxmox-xfinity.git
-cd pihole-proxmox-xfinity
+git clone https://github.com/soonlar/pihole.git
+cd pihole
